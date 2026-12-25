@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.UI {public sealed class LoadingIndicator:MonoBehaviour {public RectTransform spinner;void Update(){if(spinner)spinner.Rotate(0,0,-180*Time.unscaledDeltaTime);}}}
