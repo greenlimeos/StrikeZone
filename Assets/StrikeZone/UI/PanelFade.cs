@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.UI {[RequireComponent(typeof(CanvasGroup))]public sealed class PanelFade:MonoBehaviour {CanvasGroup group;void OnEnable(){group=GetComponent<CanvasGroup>();group.alpha=0;}void Update(){group.alpha=Mathf.MoveTowards(group.alpha,1,Time.unscaledDeltaTime*8);}}}
