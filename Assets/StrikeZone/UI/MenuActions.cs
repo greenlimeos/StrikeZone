@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.SceneManagement;
+namespace StrikeZone.UI {public sealed class MenuActions:MonoBehaviour {public void Practice()=>SceneManager.LoadSceneAsync("Gameplay");public void Quit()=>Application.Quit();public void Return()=>SceneManager.LoadSceneAsync("Menu");}}
