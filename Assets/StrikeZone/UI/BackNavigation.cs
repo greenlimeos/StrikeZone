@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.UI {public sealed class BackNavigation:MonoBehaviour {public MenuRouter router;void Update(){if(UnityEngine.Input.GetKeyDown(KeyCode.Escape)&&router)router.Show(0);}}}
