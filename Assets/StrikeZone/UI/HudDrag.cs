@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.EventSystems;
+namespace StrikeZone.UI {public sealed class HudDrag:MonoBehaviour,IDragHandler {public bool editing;public void OnDrag(PointerEventData e){if(!editing)return;var r=(RectTransform)transform;var parent=(RectTransform)r.parent;if(RectTransformUtility.ScreenPointToLocalPointInRectangle(parent,e.position,e.pressEventCamera,out var p)){p.x=Mathf.Clamp(p.x,parent.rect.xMin+r.rect.width/2,parent.rect.xMax-r.rect.width/2);p.y=Mathf.Clamp(p.y,parent.rect.yMin+r.rect.height/2,parent.rect.yMax-r.rect.height/2);r.localPosition=p;}}}}
