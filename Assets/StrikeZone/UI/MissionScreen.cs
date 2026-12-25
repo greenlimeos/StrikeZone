@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;using StrikeZone.Progression;
+namespace StrikeZone.UI {public sealed class MissionScreen:MonoBehaviour {public Text summary;void OnEnable(){if(summary)summary.text=$"Eliminations {MissionProgress.Count("kills")}/20\nMatches {MissionProgress.Count("matches")}/5";}}}
