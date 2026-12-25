@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;
+namespace StrikeZone.UI {public sealed class MatchResults:MonoBehaviour {public Text summary;public void Display(int kills,int deaths,bool won){if(summary)summary.text=$"{(won?"VICTORY":"MATCH COMPLETE")}\nKills {kills} | Deaths {deaths}";}}}
