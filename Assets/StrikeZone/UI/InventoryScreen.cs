@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;using StrikeZone.Cosmetics;
+namespace StrikeZone.UI {public sealed class InventoryScreen:MonoBehaviour {public CosmeticDefinition[] catalog;public Text listing;void OnEnable(){if(!listing)return;var s="COLLECTION\n";if(catalog!=null)foreach(var item in catalog)if(item)s+=item.displayName+"\n";listing.text=s;}}}
