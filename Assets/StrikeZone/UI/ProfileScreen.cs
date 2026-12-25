@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;using StrikeZone.Progression;
+namespace StrikeZone.UI {public sealed class ProfileScreen:MonoBehaviour {public Text stats;public InputField nickname;void OnEnable(){var p=SeasonProgress.Load();if(stats)stats.text=$"Level {p.Level} | Kills {p.kills} | Wins {p.wins}";if(nickname)nickname.SetTextWithoutNotify(PlayerPrefs.GetString("sz.name","Player"));}public void SaveName(string value){value=value.Trim();if(value.Length>20)value=value.Substring(0,20);PlayerPrefs.SetString("sz.name",value.Length==0?"Player":value);PlayerPrefs.Save();}}}
