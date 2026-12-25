@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.Core {public static class FrameRateSettings {public static void Apply(int fps){fps=fps==30||fps==90||fps==120?fps:60;Application.targetFrameRate=fps;PlayerPrefs.SetInt("sz.fps",fps);} [RuntimeInitializeOnLoadMethod]static void Load()=>Apply(PlayerPrefs.GetInt("sz.fps",60));}}
