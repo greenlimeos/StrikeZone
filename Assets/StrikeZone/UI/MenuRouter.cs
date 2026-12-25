@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.UI { public sealed class MenuRouter:MonoBehaviour { public GameObject[] screens; public void Show(int index){if(screens==null||index<0||index>=screens.Length)return;for(int i=0;i<screens.Length;i++)if(screens[i])screens[i].SetActive(i==index);} void Start()=>Show(0); } }
