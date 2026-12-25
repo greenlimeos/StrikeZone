@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;using StrikeZone.Core;
+namespace StrikeZone.UI {public sealed class SettingsScreen:MonoBehaviour {public Slider sensitivity,volume;void OnEnable(){if(sensitivity)sensitivity.SetValueWithoutNotify(GameSettings.Sensitivity);if(volume)volume.SetValueWithoutNotify(GameSettings.Volume);}public void Sensitivity(float v)=>GameSettings.Sensitivity=v;public void Volume(float v)=>GameSettings.Volume=v;}}
