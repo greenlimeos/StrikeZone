@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.UI {public sealed class HudLayout:MonoBehaviour {public RectTransform[] controls;public void Save(){for(int i=0;i<controls.Length;i++)if(controls[i]){var p=controls[i].anchoredPosition;PlayerPrefs.SetFloat($"sz.hud.{i}.x",p.x);PlayerPrefs.SetFloat($"sz.hud.{i}.y",p.y);}PlayerPrefs.Save();}void Start(){for(int i=0;i<controls.Length;i++)if(controls[i]){var p=controls[i].anchoredPosition;controls[i].anchoredPosition=new Vector2(PlayerPrefs.GetFloat($"sz.hud.{i}.x",p.x),PlayerPrefs.GetFloat($"sz.hud.{i}.y",p.y));}}}}
