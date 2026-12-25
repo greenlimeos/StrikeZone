@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace StrikeZone.Progression {public static class MissionProgress {public static int Count(string id)=>PlayerPrefs.GetInt("sz.mission."+id);public static void Add(string id,int amount){PlayerPrefs.SetInt("sz.mission."+id,Mathf.Max(0,Count(id)+Mathf.Max(0,amount)));PlayerPrefs.Save();}}}
